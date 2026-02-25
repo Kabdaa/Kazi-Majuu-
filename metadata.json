@@ -1,0 +1,5 @@
+{
+  "name": "Kazi Majuu - Premium Immigration Consultancy",
+  "description": "Ultra-premium immigration consultancy assisting Kenyan professionals and students in relocating to Australia, Denmark, Norway, and Sweden.",
+  "requestFramePermissions": ["geolocation"]
+}
